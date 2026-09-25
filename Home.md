@@ -2253,7 +2253,7 @@ You cannot use the action on this card if there are no animals in play that can 
   corporation that are not protected (by “[Protected Habitats](#protected-habitats-173-ce)”)
 
 - You have another project card or corporation card
-  containing animals that you are willing to remove
+  containing animals ([EDIT] except “[Pets](#pets-172-s)”) that you are willing to remove
 
 - Predators has cubes on it already and you choose to
   consume a predator to produce a predator (in which case the number of animal resources on this card would remain unchanged)
